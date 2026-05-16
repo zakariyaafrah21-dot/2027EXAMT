@@ -1,0 +1,32 @@
+{
+  "name": "ultimate-gcse-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ultimate GCSE 2027 Revision Planner with AI Timetable Generation",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "firebase": "^10.14.1",
+    "framer-motion": "^10.16.0",
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "typescript": "^5.3.0",
+    "zustand": "^4.4.0"
+  },
+  "overrides": {
+    "yaml": "2.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.35",
+    "tailwindcss": "3.4.5"
+  }
+}
